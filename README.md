@@ -1,21 +1,22 @@
 # AuthorKnot gated installer preview
 
-[Download Install_AuthorKnot.exe](https://github.com/Loke-Gmbh/authorknot-installer/releases/latest/download/Install_AuthorKnot.exe) · [Request a one-time key through the Loke portfolio](https://portfolio-juanlemus.vercel.app/loke/?lang=en)
+[Download Install_AuthorKnot.exe](https://github.com/Loke-gmbh/authorknot-installer/releases/download/v0.2.0-preview.2/Install_AuthorKnot.exe) · [Request a one-time key through the Loke portfolio](https://portfolio-juanlemus.vercel.app/loke/?lang=en)
 
-This public repository contains only the Windows bootstrap installer, its checksum, this README, and the MIT license. It contains no app-source archive, model weights, key-generation secret, or development history.
+This public repository contains the bootstrap installer, its checksum, this README, and the MIT license. It contains no app source archive, model weights, key-generation secret, or development history.
 
-## Install
+## Install, repair, or uninstall
 
-1. Download the installer above and verify it against SHA256SUMS.txt.
-2. Request a key through the portfolio's WhatsApp button. The maintainer manually decides whether to gift a key or discuss a voluntary contribution; this project does not process payments.
-3. Enter the key in the installer. Unused keys expire after 24 hours. First activation consumes the key and binds access to that Windows account/device.
-4. The installer downloads the private app source and model archives through the key service, verifies pinned hashes, installs them locally, and prepares Python.
-5. Open AuthorKnot. Analysis runs locally on your PC; documents are not sent to the key service or Hugging Face.
+1. Use the portfolio's WhatsApp button to request a key. The maintainer manually decides whether to gift one or discuss a voluntary contribution; AuthorKnot does not process payments.
+2. Enter the key in the installer. Unused keys expire after 24 hours. First activation consumes the key and binds it to this Windows account/device.
+3. The installer downloads the private app source and model archives through the key service, verifies pinned SHA-256 hashes, and installs them locally. It always provisions its bundled Python 3.14.11 runtime and pinned dependencies; a system Python installation is not required.
+4. Open AuthorKnot. Analysis runs on this PC. Documents are not sent to the maintainer or to Hugging Face.
 
-The key gate protects the official pre-activation download path. The bootstrap can be reverse engineered, but contains no app source, model weights, or server secrets. After activation and download, recipients can inspect or copy the installed files. This is access control, not unbreakable DRM.
+Run the installer again and choose **Repair** to restore the app, Python packages, or missing model files. An incomplete same-device installation can reuse its saved activation, and a complete installation repairs locally without another key. Choose **Uninstall** to remove the app, bundled Python environment, private models, app-specific caches, activation files, and shortcuts. Documents outside the install folder and the maintainer's separate key-generation tools are kept. A later reinstall requires a fresh key.
 
-## Preview status
+## Security and preview status
 
-The candidate has passed local compilation and resource inspection. Cloudflare reports healthy, and unauthenticated source/model archive requests return HTTP 403. A clean first install and PDF result still need acceptance testing. Worldwide model and training-data rights remain under review; this preview does not claim legal clearance or authorize donation-backed general distribution.
+The bootstrap can be reverse engineered, but it contains no app source, model weights, or server secrets. The key gate controls first-time downloads; once a recipient has installed the files, they can inspect or copy them. This is access control, not unbreakable DRM.
 
-No access keys are included or issued by this repository. Keep any key you receive private.
+The preview's dependency hash lock and installer build have been checked. A clean install and PDF analysis still need manual acceptance testing. Worldwide model and training-data rights remain under review; the MIT license does not grant rights to the separately stored weights or third-party models.
+
+The MIT license in this repository applies to the bootstrap materials only. Model weights and third-party models have their own terms. Do not post keys or sensitive information in public GitHub Issues.

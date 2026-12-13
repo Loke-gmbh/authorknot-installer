@@ -1,1 +1,1 @@
-86edf725deb48d6d3030a6a519d5dac07b80442ee76334626751be2b072c9318  Install_AuthorKnot.exe
+8739d217f94b0d79dbe9d851772de124b9ea7282ecb317b61eb00cb19a37f1fb  Install_AuthorKnot.exe
