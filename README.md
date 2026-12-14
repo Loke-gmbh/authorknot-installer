@@ -1,6 +1,6 @@
 # AuthorKnot gated installer preview
 
-[Download Install_AuthorKnot.exe](https://github.com/Loke-gmbh/authorknot-installer/releases/download/v0.2.0-preview.4/Install_AuthorKnot.exe) · [Request a one-time key through the Loke portfolio](https://portfolio-juanlemus.vercel.app/loke/?lang=en)
+[Download Install_AuthorKnot.exe](https://github.com/Loke-gmbh/authorknot-installer/releases/download/v0.2.0-preview.5/Install_AuthorKnot.exe) · [Request a one-time key through the Loke portfolio](https://portfolio-juanlemus.vercel.app/loke/?lang=en)
 
 This public repository contains the bootstrap installer, its checksum, this README, and the MIT license. It contains no app source archive, model weights, key-generation secret, or development history.
 
@@ -11,7 +11,7 @@ This public repository contains the bootstrap installer, its checksum, this READ
 3. The installer downloads the private app source and model archives through the key service, verifies pinned SHA-256 hashes, and installs them locally. It always provisions its bundled Python 3.14.11 runtime and pinned dependencies; a system Python installation is not required.
 4. Open AuthorKnot. Analysis runs on this PC. Documents are not sent to the maintainer or to Hugging Face.
 
-Run the installer again and choose **Repair** to restore the app, Python packages, or missing model files. An incomplete same-device installation can reuse its saved activation, and a complete installation repairs locally without another key. Choose **Uninstall** to remove the app, bundled Python environment, private models, app-specific caches, activation files, and shortcuts. Documents outside the install folder and the maintainer's separate key-generation tools are kept. A later reinstall requires a fresh key.
+Run the installer again and choose **Repair** to restore the app, Python packages, or missing model files. An incomplete same-device installation can reuse its saved activation, and a complete installation repairs locally without another key. Choose **Uninstall** to stop the AuthorKnot app and its associated key-gate tunnel, then remove the entire `%LOCALAPPDATA%\\AuthorKnot` folder—including Python, models, caches, logs, and activation files—plus the shortcuts. Documents outside the install folder and the maintainer's separate key-generation tools are kept. A later reinstall requires a fresh key.
 
 ## Security and preview status
 
