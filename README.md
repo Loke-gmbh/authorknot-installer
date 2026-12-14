@@ -1,6 +1,6 @@
 # AuthorKnot gated installer preview
 
-[Download Install_AuthorKnot.exe](https://github.com/Loke-gmbh/authorknot-installer/releases/download/v0.2.0-preview.7/Install_AuthorKnot.exe) · [Request a one-time key through the Loke portfolio](https://portfolio-juanlemus.vercel.app/loke/?lang=en)
+[Download Install_AuthorKnot.exe](https://github.com/Loke-gmbh/authorknot-installer/releases/download/v0.2.0-preview.8/Install_AuthorKnot.exe) · [Request a one-time key through the Loke portfolio](https://portfolio-juanlemus.vercel.app/loke/?lang=en)
 
 This public repository contains the bootstrap installer, its checksum, this README, and the MIT license. It contains no app source archive, model weights, key-generation secret, or development history.
 
@@ -20,3 +20,4 @@ The bootstrap can be reverse engineered, but it contains no app source, model we
 The preview's dependency hash lock and installer build have been checked. A clean install and PDF analysis still need manual acceptance testing. Worldwide model and training-data rights remain under review; the MIT license does not grant rights to the separately stored weights or third-party models.
 
 The MIT license in this repository applies to the bootstrap materials only. Model weights and third-party models have their own terms. Do not post keys or sensitive information in public GitHub Issues.
+
